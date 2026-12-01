@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDLIGHT — a neon arena wave-shooter</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #030312;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #wrap {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: crosshair;
+    background: #050514;
+  }
+  #hint {
+    position: fixed;
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    color: #64748b;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    user-select: none;
+    pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="hint">WASD / ARROWS TO FLY &nbsp;·&nbsp; MOUSE TO AIM &nbsp;·&nbsp; CLICK / SPACE TO FIRE &nbsp;·&nbsp; M TO MUTE</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
